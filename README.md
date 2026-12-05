@@ -11,13 +11,25 @@ SWIPR (`com.shahi.swipr`) is a lightweight, 100% offline-first Android gallery a
 
 ## Screenshots
 
-| Onboarding | Album | Folders | Organize |
+### Onboarding
+| Onboarding 1 | Onboarding 2 (Delete) | Onboarding 2 (Keep) | Onboarding 3 |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/07_onboarding.jpg" width="210" alt="SWIPR Onboarding screen" /> | <img src="docs/screenshots/01_album.jpg" width="210" alt="SWIPR Album screen" /> | <img src="docs/screenshots/02_folders.jpg" width="210" alt="SWIPR Folders screen" /> | <img src="docs/screenshots/03_organize.jpg" width="210" alt="SWIPR Organize swipe screen" /> |
+| <img src="docs/screenshots/01_onboarding_1.jpg" width="200" alt="SWIPR Onboarding 1" /> | <img src="docs/screenshots/02_onboarding_2_delete.jpg" width="200" alt="SWIPR Onboarding 2 Delete" /> | <img src="docs/screenshots/03_onboarding_2_keep.jpg" width="200" alt="SWIPR Onboarding 2 Keep" /> | <img src="docs/screenshots/04_onboarding_3.jpg" width="200" alt="SWIPR Onboarding 3" /> |
 
-| Review | Settings | Typography & Swipe Options |
+### Album & Organize
+| Album (All Media) | Folders | Organize (Card Stack) | Organize (Swipe Left) |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/05_album.jpg" width="200" alt="SWIPR Album screen" /> | <img src="docs/screenshots/06_folders.jpg" width="200" alt="SWIPR Folders screen" /> | <img src="docs/screenshots/07_organize_1.jpg" width="200" alt="SWIPR Organize screen" /> | <img src="docs/screenshots/08_organize_2_delete.jpg" width="200" alt="SWIPR Organize swipe left Delete" /> |
+
+### Organize & Review
+| Organize (Swipe Right) | Review (Clean) | Review (Queued) |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/04_review.jpg" width="210" alt="SWIPR Review screen" /> | <img src="docs/screenshots/05_settings.jpg" width="210" alt="SWIPR Settings screen" /> | <img src="docs/screenshots/06_typography.jpg" width="210" alt="SWIPR Typography & Customization" /> |
+| <img src="docs/screenshots/09_organize_3_keep.jpg" width="200" alt="SWIPR Organize swipe right Keep" /> | <img src="docs/screenshots/10_review_1_clean.jpg" width="200" alt="SWIPR Review clean state" /> | <img src="docs/screenshots/11_review_2_queue.jpg" width="200" alt="SWIPR Review delete queue" /> |
+
+### Settings & Customization
+| Appearance | Typography & Swipes | Media & Filters | Sorting & Progress | About |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/12_settings_1_appearance.jpg" width="175" alt="SWIPR Settings Appearance" /> | <img src="docs/screenshots/13_settings_2_typography.jpg" width="175" alt="SWIPR Settings Typography" /> | <img src="docs/screenshots/14_settings_3_media.jpg" width="175" alt="SWIPR Settings Media" /> | <img src="docs/screenshots/15_settings_4_progress.jpg" width="175" alt="SWIPR Settings Sorting and Progress" /> | <img src="docs/screenshots/16_settings_5_about.jpg" width="175" alt="SWIPR Settings About" /> |
 
 ---
 
@@ -56,8 +68,7 @@ SWIPR is engineered to operate completely offline:
 1. Download the latest signed APK from [**GitHub Releases**](https://github.com/waseemshahi/swipr/releases).
 2. *(Optional)* Add this repository to [**Obtainium**](https://github.com/ImranR98/Obtainium) to receive automatic update checks without SWIPR needing internet permission.
 3. You can also tap **Settings → About → Check for updates** inside SWIPR to open the Releases page in your device browser.
-
-> **Note for upgrades**: Official releases are signed with the same release key (`com.shahi.swipr`), so newer APKs install cleanly over older versions while keeping your Room swipe decisions and settings intact.
+4. Official releases share the same release signing key (`com.shahi.swipr`), so newer APKs install directly over older versions while preserving your swipe decisions and settings.
 
 ---
 
@@ -83,8 +94,6 @@ Licensed under the [**Apache License 2.0**](LICENSE). See [`LICENSE`](LICENSE) f
 # Build signed release APK (requires keystore.properties)
 ./gradlew assembleRelease
 ```
-
-> **Termux (aarch64) note**: Run with `bash gradlew ...`, set `GRADLE_USER_HOME="$HOME/.gradle"`, and point `android.aapt2FromMavenOverride` in `~/.gradle/gradle.properties` to Termux's native `aapt2`.
 
 ---
 
