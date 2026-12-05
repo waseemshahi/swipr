@@ -11,25 +11,66 @@ SWIPR (`com.shahi.swipr`) is a lightweight, 100% offline-first Android gallery a
 
 ## Screenshots
 
+*Alternating Dark & Light mode previews across all screens — expand below to view the full 32-screenshot gallery.*
+
 ### Onboarding
-| Onboarding 1 | Onboarding 2 (Delete) | Onboarding 2 (Keep) | Onboarding 3 |
+| Onboarding 1 (Dark) | Onboarding 2 · Delete (Light) | Onboarding 2 · Keep (Dark) | Onboarding 3 (Light) |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/01_onboarding_1.jpg" width="200" alt="SWIPR Onboarding 1" /> | <img src="docs/screenshots/02_onboarding_2_delete.jpg" width="200" alt="SWIPR Onboarding 2 Delete" /> | <img src="docs/screenshots/03_onboarding_2_keep.jpg" width="200" alt="SWIPR Onboarding 2 Keep" /> | <img src="docs/screenshots/04_onboarding_3.jpg" width="200" alt="SWIPR Onboarding 3" /> |
+| <img src="docs/screenshots/dark/01_onboarding_1.jpg" width="200" alt="SWIPR Onboarding 1 Dark" /> | <img src="docs/screenshots/light/02_onboarding_2_delete.jpg" width="200" alt="SWIPR Onboarding 2 Delete Light" /> | <img src="docs/screenshots/dark/03_onboarding_2_keep.jpg" width="200" alt="SWIPR Onboarding 2 Keep Dark" /> | <img src="docs/screenshots/light/04_onboarding_3.jpg" width="200" alt="SWIPR Onboarding 3 Light" /> |
 
 ### Album & Organize
-| Album (All Media) | Folders | Organize (Card Stack) | Organize (Swipe Left) |
+| Album (Dark) | Folders (Light) | Organize (Dark) | Swipe Left · Delete (Light) |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/05_album.jpg" width="200" alt="SWIPR Album screen" /> | <img src="docs/screenshots/06_folders.jpg" width="200" alt="SWIPR Folders screen" /> | <img src="docs/screenshots/07_organize_1.jpg" width="200" alt="SWIPR Organize screen" /> | <img src="docs/screenshots/08_organize_2_delete.jpg" width="200" alt="SWIPR Organize swipe left Delete" /> |
+| <img src="docs/screenshots/dark/05_album.jpg" width="200" alt="SWIPR Album Dark" /> | <img src="docs/screenshots/light/06_folders.jpg" width="200" alt="SWIPR Folders Light" /> | <img src="docs/screenshots/dark/07_organize_1.jpg" width="200" alt="SWIPR Organize Dark" /> | <img src="docs/screenshots/light/08_organize_2_delete.jpg" width="200" alt="SWIPR Organize Delete Light" /> |
 
 ### Organize & Review
-| Organize (Swipe Right) | Review (Clean) | Review (Queued) |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/09_organize_3_keep.jpg" width="200" alt="SWIPR Organize swipe right Keep" /> | <img src="docs/screenshots/10_review_1_clean.jpg" width="200" alt="SWIPR Review clean state" /> | <img src="docs/screenshots/11_review_2_queue.jpg" width="200" alt="SWIPR Review delete queue" /> |
+| Swipe Right · Keep (Dark) | Review · Clean (Light) | Review · Queue (Dark) | Settings · Theme (Light) |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/dark/09_organize_3_keep.jpg" width="200" alt="SWIPR Organize Keep Dark" /> | <img src="docs/screenshots/light/10_review_1_clean.jpg" width="200" alt="SWIPR Review Clean Light" /> | <img src="docs/screenshots/dark/11_review_2_queue.jpg" width="200" alt="SWIPR Review Queue Dark" /> | <img src="docs/screenshots/light/12_settings_1_appearance.jpg" width="200" alt="SWIPR Settings Appearance Light" /> |
 
 ### Settings & Customization
-| Appearance | Typography & Swipes | Media & Filters | Sorting & Progress | About |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/12_settings_1_appearance.jpg" width="175" alt="SWIPR Settings Appearance" /> | <img src="docs/screenshots/13_settings_2_typography.jpg" width="175" alt="SWIPR Settings Typography" /> | <img src="docs/screenshots/14_settings_3_media.jpg" width="175" alt="SWIPR Settings Media" /> | <img src="docs/screenshots/15_settings_4_progress.jpg" width="175" alt="SWIPR Settings Sorting and Progress" /> | <img src="docs/screenshots/16_settings_5_about.jpg" width="175" alt="SWIPR Settings About" /> |
+| Typography (Dark) | Media & Filters (Light) | Sorting & Progress (Dark) | About (Light) |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/dark/13_settings_2_typography.jpg" width="200" alt="SWIPR Settings Typography Dark" /> | <img src="docs/screenshots/light/14_settings_3_media.jpg" width="200" alt="SWIPR Settings Media Light" /> | <img src="docs/screenshots/dark/15_settings_4_progress.jpg" width="200" alt="SWIPR Settings Progress Dark" /> | <img src="docs/screenshots/light/16_settings_5_about.jpg" width="200" alt="SWIPR Settings About Light" /> |
+
+<details>
+<summary><strong>View all 32 screenshots (16 Dark Mode + 16 Light Mode)</strong></summary>
+
+#### Dark Mode (16)
+| Onboarding 1 | Onboarding 2 (Delete) | Onboarding 2 (Keep) | Onboarding 3 |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/dark/01_onboarding_1.jpg" width="185" alt="Dark Onboarding 1" /> | <img src="docs/screenshots/dark/02_onboarding_2_delete.jpg" width="185" alt="Dark Onboarding 2 Delete" /> | <img src="docs/screenshots/dark/03_onboarding_2_keep.jpg" width="185" alt="Dark Onboarding 2 Keep" /> | <img src="docs/screenshots/dark/04_onboarding_3.jpg" width="185" alt="Dark Onboarding 3" /> |
+
+| Album | Folders | Organize | Organize (Delete) |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/dark/05_album.jpg" width="185" alt="Dark Album" /> | <img src="docs/screenshots/dark/06_folders.jpg" width="185" alt="Dark Folders" /> | <img src="docs/screenshots/dark/07_organize_1.jpg" width="185" alt="Dark Organize" /> | <img src="docs/screenshots/dark/08_organize_2_delete.jpg" width="185" alt="Dark Organize Delete" /> |
+
+| Organize (Keep) | Review (Clean) | Review (Queue) | Settings (Theme) |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/dark/09_organize_3_keep.jpg" width="185" alt="Dark Organize Keep" /> | <img src="docs/screenshots/dark/10_review_1_clean.jpg" width="185" alt="Dark Review Clean" /> | <img src="docs/screenshots/dark/11_review_2_queue.jpg" width="185" alt="Dark Review Queue" /> | <img src="docs/screenshots/dark/12_settings_1_appearance.jpg" width="185" alt="Dark Settings Theme" /> |
+
+| Settings (Fonts) | Settings (Media) | Settings (Sorting) | Settings (About) |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/dark/13_settings_2_typography.jpg" width="185" alt="Dark Settings Fonts" /> | <img src="docs/screenshots/dark/14_settings_3_media.jpg" width="185" alt="Dark Settings Media" /> | <img src="docs/screenshots/dark/15_settings_4_progress.jpg" width="185" alt="Dark Settings Sorting" /> | <img src="docs/screenshots/dark/16_settings_5_about.jpg" width="185" alt="Dark Settings About" /> |
+
+#### Light Mode (16)
+| Onboarding 1 | Onboarding 2 (Delete) | Onboarding 2 (Keep) | Onboarding 3 |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/light/01_onboarding_1.jpg" width="185" alt="Light Onboarding 1" /> | <img src="docs/screenshots/light/02_onboarding_2_delete.jpg" width="185" alt="Light Onboarding 2 Delete" /> | <img src="docs/screenshots/light/03_onboarding_2_keep.jpg" width="185" alt="Light Onboarding 2 Keep" /> | <img src="docs/screenshots/light/04_onboarding_3.jpg" width="185" alt="Light Onboarding 3" /> |
+
+| Album | Folders | Organize | Organize (Delete) |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/light/05_album.jpg" width="185" alt="Light Album" /> | <img src="docs/screenshots/light/06_folders.jpg" width="185" alt="Light Folders" /> | <img src="docs/screenshots/light/07_organize_1.jpg" width="185" alt="Light Organize" /> | <img src="docs/screenshots/light/08_organize_2_delete.jpg" width="185" alt="Light Organize Delete" /> |
+
+| Organize (Keep) | Review (Clean) | Review (Queue) | Settings (Theme) |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/light/09_organize_3_keep.jpg" width="185" alt="Light Organize Keep" /> | <img src="docs/screenshots/light/10_review_1_clean.jpg" width="185" alt="Light Review Clean" /> | <img src="docs/screenshots/light/11_review_2_queue.jpg" width="185" alt="Light Review Queue" /> | <img src="docs/screenshots/light/12_settings_1_appearance.jpg" width="185" alt="Light Settings Theme" /> |
+
+| Settings (Fonts) | Settings (Media) | Settings (Sorting) | Settings (About) |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/light/13_settings_2_typography.jpg" width="185" alt="Light Settings Fonts" /> | <img src="docs/screenshots/light/14_settings_3_media.jpg" width="185" alt="Light Settings Media" /> | <img src="docs/screenshots/light/15_settings_4_progress.jpg" width="185" alt="Light Settings Sorting" /> | <img src="docs/screenshots/light/16_settings_5_about.jpg" width="185" alt="Light Settings About" /> |
+
+</details>
 
 ---
 
@@ -66,9 +107,8 @@ SWIPR is engineered to operate completely offline:
 ## Download & Updates (Offline-Friendly)
 
 1. Download the latest signed APK from [**GitHub Releases**](https://github.com/waseemshahi/swipr/releases).
-2. *(Optional)* Add this repository to [**Obtainium**](https://github.com/ImranR98/Obtainium) to receive automatic update checks without SWIPR needing internet permission.
-3. You can also tap **Settings → About → Check for updates** inside SWIPR to open the Releases page in your device browser.
-4. Official releases share the same release signing key (`com.shahi.swipr`), so newer APKs install directly over older versions while preserving your swipe decisions and settings.
+2. You can also tap **Settings → About → Check for updates** inside SWIPR to open the Releases page in your device browser.
+3. Official releases share the same release signing key (`com.shahi.swipr`), so newer APKs install directly over older versions while preserving your swipe decisions and settings.
 
 ---
 
