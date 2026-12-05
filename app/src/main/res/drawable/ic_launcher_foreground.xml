@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back stacked card outline (subtle) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#4A4A4A"
+        android:strokeWidth="2.2"
+        android:pathData="M37,33 L71,33 Q75,33 75,37 L75,71 Q75,75 71,75 L37,75 Q33,75 33,71 L33,37 Q33,33 37,33 Z" />
+
+    <!-- Primary SWIPR geometric card slightly tilted right -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="6">
+        <path
+            android:fillColor="#181818"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.6"
+            android:pathData="M40,34 L68,34 Q72,34 72,38 L72,70 Q72,74 68,74 L40,74 Q36,74 36,70 L36,38 Q36,34 40,34 Z" />
+
+        <!-- Minimal dot-matrix S-inspired center mark inside card -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M49,47m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0
+                              M54,47m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0
+                              M59,47m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0
+                              M49,54m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0
+                              M54,54m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0
+                              M59,54m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0
+                              M49,61m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0
+                              M54,61m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0
+                              M59,61m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    </group>
+
+    <!-- Left swipe indicator dot (Nothing Red accent) -->
+    <path
+        android:fillColor="#D71920"
+        android:pathData="M24,54m-2.8,0a2.8,2.8 0,1 1,5.6 0a2.8,2.8 0,1 1,-5.6 0" />
+
+    <!-- Right swipe indicator chevron -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M81,49 L86,54 L81,59" />
+</vector>
